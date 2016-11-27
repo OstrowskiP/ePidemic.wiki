@@ -21,6 +21,9 @@ Encje na podstawie których tworzona jest baza.
 ### security
 Pliki związane z spring-security
 
+### services
+Logika aplikacji
+
 ### App.java
 Główna klasa aplikacji. Znajduje się tam kod z przykładowym zapisem do bazy danych zaproponowany przez Arka W.
 
